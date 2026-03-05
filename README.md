@@ -140,7 +140,7 @@ RLS ensures users can only access their own records.
 ```bash
 npx vercel
 ```
-
+///
 Add environment variables in the Vercel dashboard under **Settings → Environment Variables**.
 
 ### Environment Variables Required
