@@ -152,6 +152,7 @@ Add environment variables in the Vercel dashboard under **Settings → Environme
 | `GEMINI_API_KEY` | ✅ | Google Gemini API key (server-only) |
 
 ---
+---
 
 ## 📝 License
 
