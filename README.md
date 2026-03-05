@@ -155,4 +155,4 @@ Add environment variables in the Vercel dashboard under **Settings → Environme
 
 ## 📝 License
 
-MIT — built with ❤️ using [Next.js](https://nextjs.org), [Supabase](https://supabase.com), and [Google Gemini](https://ai.google.dev).
+MIT — built with ❤️ using [Next.js](https://nextjs.org), [Supabase](https://supabase.com), and [Google Gemini](https://ai.google.dev)...
