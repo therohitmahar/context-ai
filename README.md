@@ -5,7 +5,7 @@
 ![ContextAI Workspace](./public/og-image.png)
 
 ---
-
+///
 ## ✨ Features
 
 - 🔒 **Auth** — Email/password login & signup via Supabase Auth
